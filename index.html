@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student profile, portraits and published website links.">
+  <title>Tot Gai Wicjock Wour</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-container">
+    <section class="top-grid" aria-label="Student profile">
+      <article class="card portrait-card">
+        <div class="card-heading">
+          <div class="heading-left">
+            <span class="icon-box" aria-hidden="true">▧</span>
+            <h2>Student Portraits</h2>
+          </div>
+          <span class="photo-count" id="photoCount">01 / 02</span>
+        </div>
+
+        <div class="portrait-frame">
+          <img id="studentPhoto" src="student-photo.jpg"
+               alt="Student portrait">
+          <span class="photo-hint">⇄ CLICK PHOTO TO SWITCH</span>
+        </div>
+
+        <div class="photo-buttons">
+          <button class="button button-light" id="previousPhoto" type="button">← <span>Previous</span></button>
+          <button class="button button-dark" id="nextPhoto" type="button"><span>Next photo</span> →</button>
+        </div>
+      </article>
+
+      <article class="card details-card">
+        <div class="card-heading">
+          <div class="heading-left">
+            <span class="icon-box" aria-hidden="true">▣</span>
+            <h2>Student Details</h2>
+          </div>
+        </div>
+
+        <dl class="details-list">
+          <div class="detail-row"><dt>Full name</dt><dd>TOT GAI WICJOCK WOUR</dd></div>
+          <div class="detail-row"><dt>Registration number</dt><dd>25/BCN/BU/R/0010</dd></div>
+          <div class="detail-row"><dt>Exam pass number</dt><dd>26SEM/BU/EXAM3326</dd></div>
+          <div class="detail-row"><dt>Email address</dt><dd><a href="mailto:twicjock@gmail.com">twicjock@gmail.com</a></dd></div>
+          <div class="detail-row"><dt>Phone contact</dt><dd><a href="tel:+256770905100">+256770905100</a></dd></div>
+        </dl>
+
+        <a class="github-profile" href="https://github.com/totgaiwicjockwour"
+           target="_blank" rel="noopener noreferrer">
+          <span class="github-mark" aria-hidden="true">GH</span>
+          <span class="github-text"><strong>GitHub profile</strong><small>totgaiwicjockwour</small></span>
+          <span class="external-arrow" aria-hidden="true">↗</span>
+        </a>
+      </article>
+    </section>
+
+    <section class="published-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PUBLISHED WORK</p>
+          <h1>Project Links</h1>
+        </div>
+        <p class="link-total">02 WEBSITES / 04 LINKS</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="card project-card">
+          <div class="project-heading">
+            <div class="heading-left">
+              <span class="icon-box" aria-hidden="true">♙</span>
+              <h2>Personal Website</h2>
+            </div>
+            <span class="project-number">01</span>
+          </div>
+          <a class="project-link" href="https://totgaiwicjockwour.github.io/IT-SUPPORT/" target="_blank" rel="noopener noreferrer" data-link="personal-github">
+            <span class="link-icon" aria-hidden="true">GH</span>
+            <strong>GitHub Pages</strong>
+            <span class="add-link">Add link</span><span class="external-arrow">↗</span>
+          </a>
+          <a class="project-link" href="https://github.com/totgaiwicjockwour/IT-SUPPORT.git" target="_blank" rel="noopener noreferrer" data-link="personal-netlify">
+            <span class="link-icon netlify-icon" aria-hidden="true">✳</span>
+            <strong>Netlify</strong>
+            <span class="add-link">Add link</span><span class="external-arrow">↗</span>
+          </a>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-heading">
+            <div class="heading-left">
+              <span class="icon-box" aria-hidden="true">▤</span>
+              <h2>Organisational Website</h2>
+            </div>
+            <span class="project-number">02</span>
+          </div>
+          <a class="project-link" href="https://totgaiwicjockwour.github.io/WORLD-VISION-IN-UGANDA-/" target="_blank" rel="noopener noreferrer" data-link="organisation-github">
+            <span class="link-icon" aria-hidden="true">GH</span>
+            <strong>GitHub Pages</strong>
+            <span class="add-link">Add link</span><span class="external-arrow">↗</span>
+          </a>
+          <a class="project-link" href="https://github.com/totgaiwicjockwour/WORLD-VISION-IN-UGANDA-.git" target="_blank" rel="noopener noreferrer" data-link="organisation-netlify">
+            <span class="link-icon netlify-icon" aria-hidden="true">✳</span>
+            <strong>Netlify</strong>
+            <span class="add-link">Add link</span><span class="external-arrow">↗</span>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
